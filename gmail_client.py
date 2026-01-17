@@ -1,3 +1,6 @@
+"""
+Handles all interactions with the Gmail API, including authentication.
+"""
 import pickle
 import os.path
 from googleapiclient.discovery import build
@@ -8,6 +11,9 @@ from google.auth.transport.requests import Request
 SCOPES = ['https://www.googleapis.com/auth/gmail.readonly']
 
 def get_gmail_service():
+    """
+    Authenticates with the Gmail API and returns a service object.
+    """
     creds = None
     # The file token.pickle stores the user's access and refresh tokens, and is
     # created automatically when the authorization flow completes for the first time.
